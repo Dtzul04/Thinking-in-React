@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://danieltzul.github.io/thinking-in-react",
+  "homepage": "https://Dtzul04.github.io/Thinking-in-React",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
